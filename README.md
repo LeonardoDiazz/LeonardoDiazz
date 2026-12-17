@@ -8,10 +8,10 @@
 
 ## 🧩 Proyectos destacados
 
-- 📱 [**SGR – App Android**](https://github.com/LeonardoDiazz/Integradora_Movilll): aplicación móvil en Kotlin con roles de administrador y usuario.
+- 📱 [**SGR – App Android**](https://github.com/LeonardoDiazz/SGR-Android): aplicación móvil en Kotlin con roles de administrador y usuario.
 - 🐱 [**Gatópolis**](https://github.com/LeonardoDiazz/Gatopolis): juego educativo de ética y legislación en TI hecho en Python (tkinter), proyecto en equipo de 4 personas.
 - 🍔 [**fastfood-service**](https://github.com/LeonardoDiazz/fastfood-service): servicio backend con Spring Boot (Java).
-- 📑 [**Integración de Swagger**](https://github.com/LeonardoDiazz/Integracion_de_Swagger): documentación de API REST con Swagger en Spring Boot.
+- 📑 [**Sort API con Swagger**](https://github.com/LeonardoDiazz/Sort-API-Swagger): API REST de algoritmos de ordenamiento documentada con Swagger en Spring Boot.
 
 ## 🌐 Socials:
 
