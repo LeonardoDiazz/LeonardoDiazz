@@ -12,6 +12,7 @@
 - 🐱 [**Gatópolis**](https://github.com/LeonardoDiazz/Gatopolis): juego educativo de ética y legislación en TI hecho en Python (tkinter), proyecto en equipo de 4 personas.
 - 🍔 [**fastfood-service**](https://github.com/LeonardoDiazz/fastfood-service): servicio backend con Spring Boot (Java).
 - 📑 [**Sort API con Swagger**](https://github.com/LeonardoDiazz/Sort-API-Swagger): API REST de algoritmos de ordenamiento documentada con Swagger en Spring Boot.
+- 📲 [**DigitalCore**](https://github.com/LeonardoDiazz/DigitalCore-App): prototipo móvil en React Native (Expo) con roles de administrador, personal y estudiante.
 
 ## 🌐 Socials:
 
