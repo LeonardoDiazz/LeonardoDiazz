@@ -1,6 +1,6 @@
 # 💫 Sobre mí
 
-¡Hola! Soy **Leonardo Díaz Espinosa**, desarrollador en formación de 19 años, estudiante de Desarrollo de Software Multiplataforma en la Universidad Tecnológica Emiliano Zapata (UTEZ).
+¡Hola! Soy **Leonardo Díaz Espinosa**, desarrollador en formación de 21 años, estudiante de Desarrollo de Software Multiplataforma en la Universidad Tecnológica Emiliano Zapata (UTEZ).
 
 📌 Trabajo con **Java, Kotlin, Spring Boot y Python**. He desarrollado una app Android, servicios REST documentados con Swagger y un juego de escritorio en equipo. Me interesa construir software estructurado, funcional y bien documentado, y seguir aprendiendo buenas prácticas.
 
