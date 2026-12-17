@@ -1,10 +1,12 @@
 # 💫 Sobre mí
 
-¡Hola! Soy **Leonardo Díaz Espinosa**, desarrollador en formación de 21 años, estudiante de Desarrollo de Software Multiplataforma en la Universidad Tecnológica Emiliano Zapata (UTEZ).
+¡Hola! Soy **Leonardo Díaz Espinosa**, desarrollador en formación de 21 años, estudiante de Ingeniería en Tecnologías de la Información e Innovación Digital (Desarrollo de Software Multiplataforma) en la Universidad Tecnológica Emiliano Zapata (UTEZ), en Morelos, México.
 
-📌 Trabajo con **Java, Kotlin, Spring Boot y Python**. He desarrollado una app Android, servicios REST documentados con Swagger y un juego de escritorio en equipo. Me interesa construir software estructurado, funcional y bien documentado, y seguir aprendiendo buenas prácticas.
+📌 Me enfoco en **apps móviles Android con Kotlin** y en **servicios backend con Java y Spring Boot**. También he trabajado con **Python**, **TypeScript / React Native**, **HTML y JavaScript**. He construido una app Android con login JWT y consumo de API REST, APIs documentadas con Swagger, estructuras de datos propias (listas enlazadas, colas, pilas y árboles) y un juego educativo de escritorio en equipo. Me gusta escribir código ordenado, bien documentado y fácil de mantener.
 
-🚀 Estoy abierto a colaborar, aprender de otros desarrolladores y a oportunidades de prácticas o primer empleo.
+🎯 Busco **prácticas profesionales o mi primer empleo remoto** como desarrollador de software júnior.
+
+🚀 Estoy abierto a colaborar y a aprender de otros desarrolladores.
 
 ## 🧩 Proyectos destacados
 
