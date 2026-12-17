@@ -1,21 +1,22 @@
-# 💫 About Me:
+# 💫 Sobre mí
 
-🎓 **Sobre mí**
+¡Hola! Soy **Leonardo Díaz Espinosa**, desarrollador en formación de 19 años, estudiante de Desarrollo de Software Multiplataforma en la Universidad Tecnológica Emiliano Zapata (UTEZ).
 
-¡Hola! Soy un desarrollador en formación de 19 años, actualmente estudiante de la carrera de Desarrollo de Software Multiplataforma en la Universidad Tecnológica Emiliano Zapata (UTEZ).
+📌 Trabajo con **Java, Kotlin, Spring Boot y Python**. He desarrollado una app Android, servicios REST documentados con Swagger y un juego de escritorio en equipo. Me interesa construir software estructurado, funcional y bien documentado, y seguir aprendiendo buenas prácticas.
 
-📌 Me especializo en programación con Java y C, lenguajes que me han permitido comprender tanto el desarrollo orientado a objetos como la programación de bajo nivel. Me interesa construir software eficiente, estructurado y funcional, siempre buscando aprender nuevas herramientas y buenas prácticas.
+🚀 Estoy abierto a colaborar, aprender de otros desarrolladores y a oportunidades de prácticas o primer empleo.
 
-💻 Estoy enfocado en fortalecer mis habilidades en el desarrollo de aplicaciones robustas, tanto en consola como en entornos gráficos. Me entusiasma trabajar en proyectos que representen un reto, ya sea de forma individual o en equipo.
+## 🧩 Proyectos destacados
 
-🚀 En este perfil encontrarás proyectos académicos, ejercicios de práctica y avances personales. Estoy abierto a colaborar, aprender de otros desarrolladores y seguir creciendo en el mundo del software.
+- 📱 [**SGR – App Android**](https://github.com/LeonardoDiazz/Integradora_Movilll): aplicación móvil en Kotlin con roles de administrador y usuario.
+- 🐱 [**Gatópolis**](https://github.com/LeonardoDiazz/Gatopolis): juego educativo de ética y legislación en TI hecho en Python (tkinter), proyecto en equipo de 4 personas.
+- 🍔 [**fastfood-service**](https://github.com/LeonardoDiazz/fastfood-service): servicio backend con Spring Boot (Java).
+- 📑 [**Integración de Swagger**](https://github.com/LeonardoDiazz/Integracion_de_Swagger): documentación de API REST con Swagger en Spring Boot.
 
 ## 🌐 Socials:
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Leonardo.Diaz) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/._leonaardo._) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:20233tn141@utez.edu.mx)
 
-# 💻 Tech Stack:
+## 💻 Tech Stack:
 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
